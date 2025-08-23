@@ -1,0 +1,8 @@
+stu=["venky","jayanth","thaheer","adil","sameer"]
+marks=[[30,47,56],[4,56,74],[45,45,34],[44,54,65],[54,34,34,]]
+per=[]
+for i in marks:
+    d=sum(i)//3
+    per.append(d)
+for i in range(5):
+    print("{} {} : {}%". format(i+1,stu[i],per[i]))
