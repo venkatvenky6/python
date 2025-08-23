@@ -1,0 +1,8 @@
+l=[]
+while(len(l)!=5):
+    a=int(input("Enter a number:"))
+    if a in l:
+        print("This number is already exist:")
+    else:
+        l.append(a)
+print(l)
