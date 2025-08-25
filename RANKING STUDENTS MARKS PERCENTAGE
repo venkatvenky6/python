@@ -1,0 +1,16 @@
+students=[
+    {"name": "always", "dep": "cse", "marks": [37, 57, 57]},
+    {"name": "ram", "dep": "cse", "marks": [48, 60, 50]},
+    {"name": "charan", "dep": "cse", "marks": [35, 55, 54]},
+    {"name": "fan", "dep": "cse", "marks": [46, 47, 93]},
+    {"name": "peddi", "dep": "cse", "marks": [77, 37, 47]}
+]
+for i in students:
+    tot=sum(i["marks"])
+    d=tot/3
+    i["percent"]=d
+
+result=sorted(students,key=lambda x:x["percent"],reverse=True)
+des=["FIRST","SECOND","THIRD","FOURTH","FIFTH"]
+for i in range(5):
+    print("RANK():Mr/Ms {} has scored{} stands{}".format(i+1,result[i]["name"],result[i]["percent"],des[i]))
